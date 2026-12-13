@@ -3,3 +3,5 @@ Start by reading PROJECT_STATE.md, ROADMAP.md, docs/REQUIREMENTS.md, docs/ARCHIT
 Read docs/CLINICAL_INTELLIGENCE.md on develop as a required initial-release specification, including automatic unified clinical and diary summaries. Direct Kanta integration is not a prerequisite.
 
 AI-first scope update (2026-12-13): docs/AI_CAPABILITIES.md defines required comprehensive AI functions, software automation, retrieval, reporting, technical monitoring and acceptance criteria. Preserve prior requirements; wearable integrations optional and provider availability unverified. Implementation pending.
+
+Kanta integration strategy: read docs/KANTA_CERTIFICATION_INDEPENDENCE_STRATEGY.md. User confirms inquiries to Kanta/Kela, Sensotrend and Atostek were sent 2026-12-13; do not resend. Await replies and evaluate lawful provider/partner/companion/outsourced/export routes. No scraping, credential automation or bypassing controls.
