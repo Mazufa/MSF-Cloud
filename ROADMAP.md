@@ -1,0 +1,10 @@
+# Roadmap
+- [ ] F0: verify GitHub write access, documentation, develop branch, CI plan.
+- [ ] F1: verify Oracle account eligibility and quotas, provision dedicated VPS, SSH/firewall/VPN, Docker, synthetic staging.
+- [ ] F2: inspect actual XLSM, map columns, schema/migrations, import preview and reconciliation.
+- [ ] F3: responsive PWA, symptom/treatment entry, history and editing audit.
+- [ ] F4: deterministic analytics, all interactive charts, costs and goals.
+- [ ] F5: AI tools, configurable model, consent, budget, structured findings and chat.
+- [ ] F6: durable scheduling, PDF reports, notifications, backup/restore.
+- [ ] F7: ARM64/AMD64, mobile, integration, security and recovery tests; production approval.
+Estimates from discussion: prototype 3–6 active hours, broad system 25–45, polished tested 40–70; rough only, cloud/PWA scope may require more. No delivery promise.
