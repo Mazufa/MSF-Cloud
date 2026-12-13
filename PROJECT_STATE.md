@@ -1,2 +1,4 @@
 # Project state — 2026-12-13
 Private repository Mazufa/MSF-Cloud. Eight foundation documents committed successfully to main; develop created successfully. Write access verified by commits. No application, VPS, CI, database, import or API integration implemented or tested. Existing NVIDIA Shield VPS untouched. Next: verify Oracle account eligibility and free quotas, provision dedicated VPS if permitted, then build synthetic staging and CI. Inspect actual workbook before migration; never upload it to GitHub. Model ID and pricing unverified. Report schedule and stack are proposed defaults. Read AI_HANDOVER.md and ROADMAP.md before continuing.
+
+Scope update: Clinical Intelligence and automatic cross-module AI Health Overview are mandatory initial-release requirements; see docs/CLINICAL_INTELLIGENCE.md on develop. Implementation pending. Direct Kanta API remains subject to eligibility and certification.
