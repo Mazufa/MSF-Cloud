@@ -75,27 +75,50 @@ Provide settings for:
 - Retry failed jobs and inspect understandable failure reasons.
 - Download/archive/delete report versions under the configured retention policy.
 
-## AI model strategy — OpenAI API
+## AI model strategy — autonomous model routing (OpenAI API)
 
-Use a configurable model ID; never hardcode a deprecated alias. Initial default for cost-sensitive, high-volume background work: `gpt-6-luna` (GPT-6 Luna), subject to API account availability and validation tests.
+The AI system must select, escalate, and switch models automatically per task. The user must not have to choose a model manually for routine operation. Model IDs are configuration values and must be checked against the live API account/model catalogue at deployment; never assume access from documentation alone.
 
-Current official model guidance (checked 2026-12-13):
-- GPT-6 Luna is OpenAI's efficient model for focused, high-volume tasks.
-- Published standard text token rates: USD $0.10 / 1M input tokens and $0.50 / 1M output tokens.
-- GPT-5 nano is deprecated; OpenAI's deprecation page lists GPT-6 Luna as its replacement. Do not start a new integration on GPT-5 nano.
-- Do not confuse GPT-6 Luna with the legacy GPT-4.1 nano model.
+### Approved model tiers
 
-Use GPT-6 Luna for routine extraction, classification, concise summaries, report drafting and low-cost background analysis after structured source data has been prepared. Use deterministic code—not an LLM—for arithmetic, unit conversions, reference-range comparisons, trend calculations, cost totals and date-window logic.
+1. **Routine/default: GPT-6 Luna** — API model ID `gpt-6-luna`.
+   Use for high-volume, cost-sensitive extraction, classification, structured summaries, routine trend commentary, report drafting and ordinary assistant tasks.
+2. **Advanced reasoning: GPT-6.2 Sol** — API model ID `gpt-6.2-sol`.
+   Use automatically for complex or ambiguous synthesis, cross-document conflicts, difficult multi-source reasoning, complex technical planning and tasks that fail Luna's deterministic quality gates.
+3. **Exceptional escalation: GPT-6.3 Astra** — API model ID `gpt-6.3-astra`.
+   Use only for rare, especially difficult tasks that remain unresolved after Sol, or when a task policy explicitly requires the highest-capability tier and the configured budget permits it.
 
-For complex, ambiguous or high-impact clinical synthesis, optionally route a narrowly scoped task to a more capable configurable model (for example GPT-6.1 Terra or GPT-6.2 Sol) only when needed, within budget and after validating model availability. The system must label model-generated interpretation, cite source records, expose uncertainty and never diagnose or change medication. Model output is decision support for the user and clinician, not medical authority.
+Current official model selection guidance describes GPT-6 Luna as the cost-sensitive high-volume option, GPT-6.2 Sol as the balance of intelligence and cost, and GPT-6.2 Astra as the flagship for hardest tasks. GPT-6.3 Astra is also listed in the current pricing catalogue. Verify exact model IDs and account availability before implementation. Official references: https://developers.openai.com/api/docs/models and https://developers.openai.com/api/docs/pricing.
 
-Before production:
-- Verify model IDs and access in the user's API account.
-- Run a synthetic, clinician-reviewed evaluation set for extraction accuracy, hallucination rate, source attribution, Finnish-language quality and consistency.
-- Compare Luna with a stronger model on representative synthetic cases.
-- Set hard monthly/daily spend limits, per-job token ceilings, caching where appropriate, retry limits and a circuit breaker.
-- Record model ID, prompt/template version, token usage, estimated cost and output validation result for each AI job.
-- Do not send real health data until consent, provider data-processing terms, retention configuration and privacy/security review are complete.
+### Routing and escalation policy
+
+- A task classifier evaluates task type, complexity, ambiguity, number of sources, conflict level, output requirements, risk tier and budget before choosing the initial model.
+- Default to Luna unless the task's predefined complexity/risk policy requires Sol or Astra.
+- Validate outputs using deterministic checks: schema validity, required source references, cited record existence, date/unit consistency, completeness, contradictions, missingness and task-specific tests.
+- Escalate Luna → Sol when objective validation fails, sources conflict, important ambiguity remains, or the task meets a predefined complex-reasoning rule.
+- Escalate Sol → Astra only when objective validation still fails or a predefined exceptional-complexity rule applies. Do not escalate repeatedly without a bounded reason.
+- The router may retry with the same model for transient errors, but must not mistake transport/API errors for reasoning failure.
+- Model self-reported confidence alone is never sufficient to accept a result or trigger escalation.
+- Store the selected model, reason for selection/escalation, prompt/template version, data revision, token usage, estimated cost, validation results and final disposition for every AI job.
+- Use deterministic code for arithmetic, unit conversions, reference-range comparisons, trend calculations, cost totals and date-window logic. LLMs explain validated calculations; they do not replace them.
+- All clinical outputs remain informational decision support. No autonomous diagnosis, medication change, treatment selection, emergency monitoring or safety clearance.
+
+### Cost controls and fallback
+
+- Configure hard daily, monthly and per-job spending limits, token ceilings, bounded retries and a circuit breaker.
+- The router must check estimated task cost and remaining budget before each escalation. If the next tier exceeds policy, stop escalation, retain the best validated lower-tier result with an explicit limitation, or mark the task unresolved.
+- Prefer prompt caching and eligible background processing where supported and appropriate.
+- If the API is unavailable, continue deterministic calculations, local reports, queueing and data capture; mark AI-dependent sections as pending/unavailable rather than inventing results.
+- Model pricing changes. Load prices from maintained configuration and verify the current official pricing page before production; do not hardcode the figures below as permanent.
+- Standard text pricing checked 2026-12-13: GPT-6 Luna $0.10 / $0.50, GPT-6.2 Sol $2.00 / $10.00, GPT-6.3 Astra $8.00 / $40.00 per 1M input/output tokens. Prices and model availability can change; verify before deployment.
+
+### Production validation
+
+- Verify all three model IDs and API access in the user's account.
+- Evaluate the same synthetic task set across Luna, Sol and Astra for extraction accuracy, source attribution, hallucination rate, Finnish quality, reasoning quality and consistency.
+- Establish objective escalation thresholds using test results; do not assume a model is correct merely because it is more expensive.
+- Clinician-review synthetic clinical evaluation cases before real health data is processed.
+- Apply consent, data minimization, provider data-processing terms, retention review and privacy/security approval before sending real health data to the API.
 
 ## Acceptance criteria
 
