@@ -10,3 +10,5 @@
 - [ ] F7: ARM64/AMD64, mobile, integration, security and recovery tests; production approval.
 Estimates from discussion: prototype 3–6 active hours, broad system 25–45, polished tested 40–70; rough only, cloud/PWA scope may require more. No delivery promise.
 AI-first scope update (2026-12-13): docs/AI_CAPABILITIES.md defines required comprehensive AI functions, software automation, retrieval, reporting, technical monitoring and acceptance criteria. Preserve prior requirements; wearable integrations optional and provider availability unverified. Implementation pending.
+
+- [ ] Kanta integration independence workstream: review Kanta/Kela, Sensotrend and Atostek replies; evaluate lawful partner, companion-app, outsourced integration and official export routes per docs/KANTA_CERTIFICATION_INDEPENDENCE_STRATEGY.md. Do not resend inquiries; do not use scraping or credential automation.
