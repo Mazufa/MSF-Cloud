@@ -11,3 +11,6 @@ Autonomous model routing requirement (2026-12-13): AI selects models automatical
 
 ## Kanta integration update — 2026-12-18
 Kela's written response (provided by the owner) confirms personal non-commercial use and direct or intermediary connection in principle, subject to applicable essential requirements. Customer test service and joint testing are free; development, test environment and security assessment costs remain the developer's responsibility. Sensotrend response unconfirmed; Atostek's current model unsuitable per owner's 2026-12-15 report. See docs/integrations/kanta-regulatory-requirements.md. Production integration remains BLOCKED; historical import and fully automatic synchronization are mandatory and manual PDF import is not a substitute. Next: review THL 4/2024 and 5/2024 profiles, clarify eligibility/certification responsibilities, assess provider coverage and obtain itemized costs and written approval. Documentation update only; no application code, live-data transfer, deployment, tests or paid services added by this milestone. Existing plans remain intact.
+
+## Project naming — 2026-12-18
+The project display name is now MSF Cloud (formerly MSF Cloud 4.0). Repository path remains Mazufa/MSF-Cloud. No functional scope, version history or integration approval status changed.
