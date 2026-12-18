@@ -1,4 +1,4 @@
-# MSF Cloud 4.0 — Kanta integration proposal
+# MSF Cloud — Kanta integration proposal
 
 Status: PROPOSED / BLOCKED pending provider and regulatory confirmation. 2026-12-13.
 
