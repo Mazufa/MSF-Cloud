@@ -12,3 +12,5 @@ AI-first scope update (2026-12-13): docs/AI_CAPABILITIES.md defines required com
 
 ## Unreleased — 2026-12-18
 - Documented owner-supplied Kela/Kanta response: non-commercial personal use and direct/intermediary models possible in principle; applicable requirements remain. Added regulatory sources, partner status, approval checklist and cost questions. Preserved automatic historical and incremental synchronization as mandatory. Documentation only; no production approval, code changes, new software test results or paid services.
+
+- Adopted MSF Cloud as the project name (formerly MSF Cloud 4.0); updated active documentation only. No scope or release-status change.
