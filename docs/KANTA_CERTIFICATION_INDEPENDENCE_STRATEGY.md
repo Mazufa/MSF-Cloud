@@ -162,3 +162,6 @@ Related documents:
 - docs/AI_CAPABILITIES.md
 - docs/SECURITY.md
 - ROADMAP.md
+
+## 11. Update — 2026-12-18
+Kela's written response supplied by the project owner confirms that an application can be personal/non-commercial and that direct or intermediary connection is possible in principle. Applicable essential requirements remain regardless of the model, so no separate-certification exemption is assumed. The free customer test service and joint testing do not remove development or assessment costs. Add a direct connection to the options being compared; keep Sensotrend preferred pending reply and Atostek's current model unsuitable (owner report 2026-12-15). Follow the open approval checklist in [Kanta regulatory requirements](integrations/kanta-regulatory-requirements.md). Automatic historical and incremental synchronization is mandatory for full MSF Cloud; manual imports are not a substitute. No production integration approval yet.

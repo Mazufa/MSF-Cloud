@@ -1,4 +1,4 @@
-# MSF Cloud 4.0 — Requirements
+# MSF Cloud — Requirements
 Status: agreed direction, implementation pending. 2026-12-13.
 Personal single-user health diary, Finnish-first, mobile-first Android installable PWA and desktop browser. Both interfaces use one backend and one database; no separate native Android or desktop application required. Replace VBA as core; retain XLSM import and Excel export. Preserve originals and historical values, missing != zero, record provenance, timestamps, corrections and audit history. Import preview, duplicate detection, reconciliation and rollback.
 Symptoms: neuropathic pain, anxiety, depression, insomnia, edema, tension, irritability; extensible scales and units, morning/day/evening entries, optional notes, no invented measurements. Treatments: MSF laser acupuncture, cold therapy, hypnotherapy, physiotherapy (multiple methods), LymphaTouch, lymph therapy; extensible. Record planned/completed status, date/time, method, region, duration, pre/post measures, effect duration, cost, reimbursement and notes.
