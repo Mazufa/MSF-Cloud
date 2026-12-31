@@ -32,3 +32,6 @@ Manual PDF and XLSM imports remain separate supporting features, not acceptance 
 
 ## Medication and prescription coverage — mandatory release gate
 Use an approved authoritative source for automatic prescription and medication retrieval, historical import and updates. Preserve provenance, timestamps, statuses, and distinctions between prescriptions, dispensed medicines and documented medication mentions where available. Do not infer a complete or current medication list from narrative notes alone. Mark missing, stale or partial coverage explicitly; avoid automated clinical decisions. Official user-export imports may support a limited interim implementation but do not satisfy the automatic full-release requirement. The Prescription Centre interface extension currently has no confirmed schedule. Develop adapters and reconciliation tests on synthetic data while awaiting approved technical specifications; no live data or production credentials until authorization and certifications are fulfilled.
+
+## Related provider proposal
+See [proposed Sensotrend interoperability interface](sensotrend-api-proposal.md) for the consumer-side contract and pilot discussion agenda. It is not a confirmed provider specification. Keep source selection and medication coverage gates independent of any potential pilot.
