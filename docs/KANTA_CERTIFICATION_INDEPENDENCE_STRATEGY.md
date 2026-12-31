@@ -26,6 +26,8 @@ Automatic synchronization remains the target. Manual PDF upload is a fallback/in
 
 ### Route A — Authorized provider as Kanta-facing integration partner
 
+Sensotrend is the primary candidate. Atostek is excluded from active consideration and is not a fallback under the owner decision of 2026-12-31.
+
 Ask a provider that already operates an approved Kanta wellbeing application integration whether it can lawfully expose the user's authorized data to MSF Cloud through a documented API, webhook, export endpoint or other supported mechanism.
 
 Questions:
@@ -85,8 +87,7 @@ A data-subject access right does not itself create an automated API or authorize
 
 - Positive response with supported API and written permission: evaluate Route A first; verify data coverage, consent, security, costs and contract.
 - Partially positive response: identify exactly which data types, delivery cadence or technical permissions are missing; negotiate a limited pilot or companion model.
-- Negative response from one provider: approach the other provider and investigate Routes B–D.
-- Negative responses from both providers: request Kanta's written clarification on other lawful integration/partner models and seek a specialist vendor assessment.
+- If Sensotrend cannot support the required model: request Kanta's written clarification on lawful alternatives, including conditional direct integration, and reassess Routes B–D without Atostek.
 - No affordable compliant route: continue MSF Cloud development using user-initiated lawful imports and provider-neutral adapters; keep the automatic Kanta integration as an open feasibility workstream. Do not replace it with scraping or credential automation.
 
 ## 5. Questions for Kanta / Kela
@@ -99,7 +100,7 @@ A data-subject access right does not itself create an automated API or authorize
 6. Are there official recurring export or personal data delivery mechanisms that do not require the recipient to become a Kanta wellbeing application provider?
 7. Which guidance documents and contact points should a single-user project use before investing in development?
 
-## 6. Questions for Sensotrend and Atostek
+## 6. Questions for Sensotrend
 
 1. Can your service provide an authorized, recurring data feed to the user's own MSF Cloud instance?
 2. Is an API, webhook, FHIR endpoint, structured export or other supported interface available?
@@ -151,8 +152,8 @@ This workstream is complete only when:
 ## 10. Current status and next actions
 
 - Kanta/Kela, Sensotrend and Atostek inquiries have been sent by the user on 2026-12-13, as confirmed in the current project conversation. Do not resend duplicate inquiries.
-- Await and review the replies.
-- When replies arrive, map each answer against Routes A–D and the question lists above.
+- Historical inquiries are retained for traceability; focus further partner discussions on Sensotrend and do not reopen Atostek inquiries.
+- Map current Kanta and Sensotrend answers against Routes A–D and the question lists above.
 - Do not claim any provider has agreed until a written response confirms it.
 - Continue independent MSF Cloud development on the existing roadmap while the integration feasibility workstream is pending.
 
@@ -164,4 +165,7 @@ Related documents:
 - ROADMAP.md
 
 ## 11. Update — 2026-12-18
-Kela's written response supplied by the project owner confirms that an application can be personal/non-commercial and that direct or intermediary connection is possible in principle. Applicable essential requirements remain regardless of the model, so no separate-certification exemption is assumed. The free customer test service and joint testing do not remove development or assessment costs. Add a direct connection to the options being compared; keep Sensotrend preferred pending reply and Atostek's current model unsuitable (owner report 2026-12-15). Follow the open approval checklist in [Kanta regulatory requirements](integrations/kanta-regulatory-requirements.md). Automatic historical and incremental synchronization is mandatory for full MSF Cloud; manual imports are not a substitute. No production integration approval yet.
+Kela's written response supplied by the project owner confirms that an application can be personal/non-commercial and that direct or intermediary connection is possible in principle. Applicable essential requirements remain regardless of the model, so no separate-certification exemption is assumed. The free customer test service and joint testing do not remove development or assessment costs. Add a direct connection to the options being compared; keep Sensotrend preferred and retain the earlier Atostek assessment as historical context. Follow the open approval checklist in [Kanta regulatory requirements](integrations/kanta-regulatory-requirements.md). Automatic historical and incremental synchronization is mandatory for full MSF Cloud; manual imports are not a substitute. No production integration approval yet.
+
+## 12. Partner decision — 2026-12-31
+Sensotrend is the primary integration partner candidate; Atostek is removed from all active and fallback planning. Discuss pilot feasibility, requirements and costs with Sensotrend. Direct Kanta connection remains conditional; no partnership, certification exemption or production access is assumed.
