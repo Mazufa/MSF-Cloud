@@ -28,7 +28,9 @@ Manual PDF or XLSM import does not satisfy the automatic Kanta integration requi
 - [x] Record Kanta's clarification: historical retrieval and justified autonomous synchronization are possible in principle; required business ID and consent/processing conditions documented; Prescription Centre retrieval is currently unavailable.
 - [x] Record Sensotrend's 2026-12-13 response: planned restricted one-time file export; third-party automated API only planned.
 - [ ] Obtain Kanta clarification on business-ID registration status, test access, approved alternatives and Prescription Centre expansion timeline/pilot opportunities; review detailed certification requirements with THL and obtain security assessment estimates.
-- [ ] Obtain Sensotrend response to proposed pilot partnership, machine-readable export format, automated API scope/timing, medication coverage, responsibilities and costs.
+- [x] Prepare the [proposed Sensotrend interface](docs/architecture/sensotrend-api-proposal.md) for requirements discussion.
+- [ ] Arrange provider discussion; confirm participation, machine-readable export format, automated API scope/timing, medication coverage, responsibilities and costs.
+- [ ] Explore HL7 Finland Personal Health SIG participation and submit interoperability requirements for authoritative medication coverage via approved channels.
 - [ ] Establish lawful, authoritative automatic medication/prescription integration with source identifiers, effective dates, status and reconciliation; distinguish documented medication mentions from structured prescription records. Explicitly flag missing/partial/stale coverage. Manual imports do not substitute for the full automation requirement.
 - [ ] Choose compliant route and prepare detailed technical development plan; verify using synthetic fixtures and complete applicable approval before actual sensitive data processing.
 
