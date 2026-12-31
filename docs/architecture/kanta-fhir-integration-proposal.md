@@ -3,9 +3,10 @@
 Status: PROPOSED / BLOCKED pending provider and regulatory confirmation. Updated 2026-12-31.
 
 ## Partner preference
-1. Sensotrend — preferred candidate for personal health data export.
-2. Atostek ERA — alternative integration partner; select instead if coverage, authorization and pricing are better.
-3. Direct Kanta connection — alternative to compare, subject to eligibility and applicable requirements.
+1. Sensotrend — primary candidate for authorized personal health data export and potential pilot cooperation.
+2. Direct Kanta connection — conditional alternative, subject to eligibility and applicable requirements.
+
+Atostek ERA is excluded from active consideration and is not a fallback (owner decision, 2026-12-31). Historical assessments are retained only for traceability.
 
 Kanta/Kela is the authoritative source of applicable requirements, not a commercial integration partner.
 
@@ -26,7 +27,7 @@ Prefer FHIR R4 REST API with webhooks if supported, scheduled reconciliation, FH
 Oracle Cloud VPS; Python/FastAPI; HL7 FHIR R4; CDA R2; HAPI FHIR; PostgreSQL; APScheduler; provider-supported webhooks; multi-model AI routing; React/TypeScript; Kotlin Android; Docker.
 
 ## Decision gate
-Obtain written confirmation of coverage, historical and incremental export, authentication/consent lifecycle, lawful onward processing, certification scope and total costs. Compare providers before selecting a partner. No production integration development until the legal and technical route is confirmed. Never commit actual patient records or credentials to GitHub.
+Obtain written confirmation of coverage, historical and incremental export, authentication/consent lifecycle, lawful onward processing, certification scope and total costs. Assess Sensotrend feasibility and the conditional direct route before making a final implementation decision. No production integration development until the legal and technical route is confirmed. Never commit actual patient records or credentials to GitHub.
 
 Manual PDF and XLSM imports remain separate supporting features, not acceptance substitutes for approved automated Kanta synchronization. Review THL Regulations 4/2024 and 5/2024 and the relevant profiles before selecting a route.
 
