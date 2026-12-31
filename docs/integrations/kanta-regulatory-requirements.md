@@ -23,7 +23,7 @@ References supplied by Kela (full requirements and current applicability remain 
 | --- | --- | --- |
 | Kela / Kanta | Constructive response received | Personal use and both connection models possible in principle; scope, eligibility, authorization and assessment questions remain open. |
 | Sensotrend | Preferred pilot candidate; automated API not available as of provider reply | Owner-provided response dated 2026-12-13: limited initial file-export service planned for restricted testing; third-party API is a future concept requiring identity and certification clarification. Pilot proposal drafted; no partnership, schedule or price agreed. |
-| Atostek ERA | Current model unsuitable | Project owner's report of 2026-12-15: technical route possible but A1 certification/registration and commercial model make current proposal unsuitable. Revisit only if a compliant alternative and acceptable costs are confirmed. |
+| Atostek ERA | Excluded; not a fallback | Historical assessment: existing model unsuitable. Owner decision on 2026-12-31 removes Atostek from active consideration. |
 
 All three parties have responded based on owner-supplied correspondence; latest mailbox state has not been independently checked. Targeted follow-up drafts prepared on 2026-12-31; sending and any further approvals are not confirmed.
 
@@ -40,7 +40,7 @@ All three parties have responded based on owner-supplied correspondence; latest 
 
 ## Decision
 
-Compare direct connection, Sensotrend and Atostek/other approved intermediary models. No route has been approved for MSF Cloud production use. Comprehensive historical import and fully automated synchronization via an approved interface remain mandatory; manual PDF/XLSM imports are separate features, not substitutes. Existing independent diary/analytics development may proceed only with synthetic data or otherwise approved scope; no production Kanta adapter, live credentials or actual patient data before the gate is satisfied.
+Prioritize Sensotrend; assess direct connection only as a conditional alternative. Atostek is excluded. No route has been approved for MSF Cloud production use. Comprehensive historical import and fully automated synchronization via an approved interface remain mandatory; manual PDF/XLSM imports are separate features, not substitutes. Existing independent diary/analytics development may proceed only with synthetic data or otherwise approved scope; no production Kanta adapter, live credentials or actual patient data before the gate is satisfied.
 
 ## Second Kanta clarification — 2026-12-31
 Summary of owner-supplied written response; no confidential correspondence, case identifiers, personal data or contact details reproduced. This is not a legal opinion or production approval.
